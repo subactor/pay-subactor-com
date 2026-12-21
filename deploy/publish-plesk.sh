@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-PLESK_HOST="${PLESK_HOST:-plesk}"
+PLESK_HOST="${PLESK_HOST:-subactor}"
 VHOST_ROOT="${VHOST_ROOT:-/var/www/vhosts/subactor.com}"
 HTTPDOCS_DIR="/var/www/vhosts/subactor.com/pay.subactor.com"
 APP_LIB_DIR="/var/www/vhosts/subactor.com/pay-subactor-com-app/lib"
